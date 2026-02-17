@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentra | Find Your Expert Mentor</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #4F46E5;
+            --secondary-color: #0ea5e9;
+            --dark-bg: #0f172a;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            background-color: #f8fafc;
+        }
+
+        /* Navbar */
+        .navbar {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            transition: 0.3s;
+        }
+
+        /* Hero Section with Image Overlay */
+        .hero-section {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+                        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        .btn-primary-custom {
+            background: var(--primary-color);
+            border: none;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.4);
+        }
+
+        /* Section Styling */
+        .section-padding { padding: 100px 0; }
+        
+        .step-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            transition: 0.4s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            background: #eef2ff;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+
+        /* Rating Bars */
+        .progress { height: 8px; border-radius: 10px; margin-top: 10px; }
+
+        /* Footer */
+        .cta-gradient {
+            background: linear-gradient(135deg, #4F46E5 0%, #0ea5e9 100%);
+            border-radius: 30px;
+            padding: 60px;
+            color: white;
+        }
+
+        /* Responsive Fixes */
+        @media (max-width: 768px) {
+            .hero-section h1 { font-size: 2.5rem; }
+            .cta-gradient { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-primary" href="#">SENTRA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link px-3" href="#how-it-works">How it Works</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-primary ms-lg-3 rounded-pill px-4" href="#">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-primary-custom ms-lg-2 mt-2 mt-lg-0" href="#">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <span class="badge bg-info mb-3 px-3 py-2 rounded-pill">#1 Student Counseling Platform</span>
+                    <h1 class="display-3 fw-bold mb-4">Unlock Your Future. <br><span class="text-info">Find Your Mentor.</span></h1>
+                    <p class="lead mb-5 text-light opacity-75">Connect with expert counselors who are active in the field, ensuring the most up-to-date and relevant advice for your career journey.</p>
+                    
+                    <div class="glass-card d-flex flex-wrap gap-3">
+                        <div class="flex-grow-1">
+                            <input type="text" class="form-control form-control-lg border-0 bg-transparent text-white" placeholder="Search for your dream career...">
+                        </div>
+                        <button class="btn btn-primary-custom">Explore Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="section-padding">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5" data-aos="fade-up">How Sentra Works</h2>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-card">
+                        <div class="icon-box"><i class="fas fa-search"></i></div>
+                        <h4 class="fw-bold">1. Find Match</h4>
+                        <p class="text-muted">Search from 10k+ verified expert mentors.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-card">
+                        <div class="icon-box"><i class="fas fa-comments"></i></div>
+                        <h4 class="fw-bold">2. Connect</h4>
+                        <p class="text-muted">Chat and discuss your requirements freely.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-card">
+                        <div class="icon-box"><i class="fas fa-calendar-alt"></i></div>
+                        <h4 class="fw-bold">3. Book Session</h4>
+                        <p class="text-muted">Pick a time that suits your schedule.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-card">
+                        <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                        <h4 class="fw-bold">4. Achieve Goals</h4>
+                        <p class="text-muted">Get guided and reach your dream university.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="section-padding bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="fw-bold mb-4">Why Students Love <br>Getting Help With Us</h2>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="p-4 border rounded-4 text-center">
+                                <h3 class="fw-bold text-primary">900+</h3>
+                                <p class="text-muted mb-0">Expert Mentors</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-4 border rounded-4 text-center">
+                                <h3 class="fw-bold text-success">4.8/5</h3>
+                                <p class="text-muted mb-0">User Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-4 bg-light rounded-4">
+                        <h5 class="fw-bold mb-4">Platform Performance</h5>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between"><span>Quality of Advice</span> <span>98%</span></div>
+                            <div class="progress"><div class="progress-bar bg-primary" style="width: 98%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between"><span>Responsiveness</span> <span>92%</span></div>
+                            <div class="progress"><div class="progress-bar bg-info" style="width: 92%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between"><span>Success Rate</span> <span>95%</span></div>
+                            <div class="progress"><div class="progress-bar bg-success" style="width: 95%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5" data-aos="zoom-in">
+        <div class="cta-gradient text-center">
+            <h2 class="display-5 fw-bold mb-3">Ready to Get Started?</h2>
+            <p class="lead mb-5 opacity-75">Join thousands of students who have already found their path.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-light rounded-pill px-5 py-3 fw-bold text-primary">I'm a Student</button>
+                <button class="btn btn-outline-light rounded-pill px-5 py-3 fw-bold">I'm a Counselor</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container text-center">
+            <p class="mb-0 opacity-50">&copy; 2026 Sentra Counseling Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                document.querySelector('.navbar').classList.add('shadow', 'bg-white');
+            } else {
+                document.querySelector('.navbar').classList.remove('shadow', 'bg-white');
+            }
+        });
+    </script>
+</body>
+</html>
